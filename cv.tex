@@ -29,130 +29,71 @@
 \moderncvstyle{casual} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
 \moderncvcolor{blue} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
 
-\usepackage{lipsum} % Used for inserting dummy 'Lorem ipsum' text into the template
 
-\usepackage[scale=0.75]{geometry} % Reduce document margins
+\usepackage[scale=0.8]{geometry} % Reduce document margins
 %\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
 %\setlength{\makecvtitlenamewidth}{10cm} % For the 'classic' style, uncomment to adjust the width of the space allocated to your name
-\usepackage{apacite}
 
 %\newcites{article,book}{{Articles},{Books}}
 %----------------------------------------------------------------------------------------
 %	NAME AND CONTACT INFORMATION SECTION
 %----------------------------------------------------------------------------------------
 
-\firstname{Afshin (Ash)} % Your first name
+\firstname{Afshin} % Your first name
 \familyname{Rahimi} % Your last name
 
-% All information in this block is optional, comment out any lines you don't need
-%\title{Curriculum Vitae}
-\address{School of Information Technology \& Elect Engineering The University of Queensland}{St. Lucia, Brisbane, QLD 4072, Australia (citizen)}
-%\mobile{(61) 469 802503}
-%\phone{(000) 111 1112}
-%\fax{(000) 111 1113}
+\address{Amazon}{Melbourne, Australia (citizen)}
 \email{afshinrahimi@gmail.com}
-\homepage{afshinrahimi.github.io}{afshinrahimi.github.io} % The first argument is the url for the clickable link, the second argument is the url displayed in the template - this allows special characters to be displayed such as the tilde in this example
-\extrainfo{Lecturer, University of Queensland}
-%\extrainfo{Residential Status: Permanent Resident}
-\photo[70pt][0.4pt]{pictures/picture2} % The first bracket is the picture height, the second is the thickness of the frame around the picture (0pt for no frame)
-%\quote{"A witty and playful quotation" - John Smith}
+\homepage{afshinrahimi.github.io}{afshinrahimi.github.io}
+\extrainfo{Senior Applied Scientist}
+\photo[70pt][0.4pt]{pictures/picture2}
 
 %----------------------------------------------------------------------------------------
 
 \begin{document}
-\renewcommand{\bibname}{Publications}
-\renewcommand{\refname}{Publications}
-%----------------------------------------------------------------------------------------
-%	COVER LETTER
-%----------------------------------------------------------------------------------------
 
-% To remove the cover letter, comment out this entire block
-\iffalse
-\clearpage
-
-\recipient{HR Department}{Corporation\\123 Pleasant Lane\\12345 City, State} % Letter recipient
-\date{\today} % Letter date
-\opening{Dear Sir or Madam,} % Opening greeting
-\closing{Sincerely yours,} % Closing phrase
-\enclosure[Attached]{curriculum vit\ae{}} % List of enclosed documents
-
-\makelettertitle % Print letter title
-
-\lipsum[1-2] % Dummy text
-\lipsum[4] % Dummy text
-
-\makeletterclosing % Print letter signature
-
-\newpage
-\fi
-%----------------------------------------------------------------------------------------
-%	CURRICULUM VITAE
-%----------------------------------------------------------------------------------------
-
-\makecvtitle % Print the CV title
+\makecvtitle
 
 %----------------------------------------------------------------------------------------
-%	EDUCATION SECTION
+%	EDUCATION
 %----------------------------------------------------------------------------------------
-\section{Research Interests}
-\cventry{}{}{}{}{}{I'm interested in research within the fields of Natural Language Processing, Social Network Analysis and Machine Learning.
-I am specifically interested in exploiting both structured and unstructured data to help machines understand human languages.
-}
+
 \section{Education}
 
-\cventry{2014--2018}{PhD in Computer Science}{The University of Melbourne}{Melbourne, Australia}{}{Thesis: Analysing the Interplay of Location, Language and Links Utilising Geotagged Twitter Content.}  % Arguments not required can be left empty
+\cventry{2014--2018}{PhD in Computer Science}{The University of Melbourne}{Melbourne, Australia}{}{Thesis: Analysing the Interplay of Location, Language and Links Utilising Geotagged Twitter Content.}
 \cventry{2010--2013}{MSc. Computational Linguistics}{Sharif University of Technology}{Tehran, Iran}{}{Thesis: An Information Theoretic Analysis of Phonetic Sequences, The Case of Sonority.}
 \cventry{2002--2006}{BSc. Computer Science}{Sharif University of Technology}{Tehran, Iran}{}{Thesis: Authorship Attribution of Persian Texts.}
 
-\section{Academic Activities}
-
-\cvitem{Reviewing}{Reviewed for ACL, EMNLP and EACL
-	in the last few years.}
-\cvitem{Teaching}{
-	\begin{itemize}
-	\item Coordinator for Introduction to Data Science, 2021 and 2022, UQ.
-		\item Coordinator for Database Principles, Sem-1 2020 and 2021, UQ.
-		\item Lecturer for Undergraduate Machine Learning, Unimelb, 2019.
-		\item Tutor for Web Search and Text Analytics, AI for Mechatronics, Statistical Machine Learning, Database Systems, Cloud Computing at The University of Melbourne and Newman College, multiple years.
-	\end{itemize}	
-}
-\cvitem{Organisation}{
-	\begin{itemize}
-	\item Co-chair of ALTA 2021 conference.
-		\item Computational Social Science Area Chair for ACL 2020.
-		\item Co-organiser for W-NUT Workshop 2016, 2018, 2019.
-		\item Co-organiser for shared tasks in W-NUT 2016 and 2020.
-		\item Remote Presentation Chair for ACL 2018.
-	\end{itemize}
-}
-\cvitem{Student Supervision}{
-	\begin{itemize}
-		\item About ten bachelor and master thesis supervision.
-		\item Three PhD students.
-	\end{itemize}
-}
-
-% Publications from a BibTeX file using the multibib package
-\section{Publications}
-\nocite{*}
-\bibliographystyle{plainyr}
-\bibliography{publications.bib}
-
-
-
 %----------------------------------------------------------------------------------------
-%	WORK EXPERIENCE SECTION
+%	WORK EXPERIENCE
 %----------------------------------------------------------------------------------------
 
 \section{Work Experience}
-\cventry{01/2020--now}{Lecturer (Assistant Professor)}{\textsc{University of Queensland}}{Brisbane, Australia}{}{}
+\cventry{11/2022--now}{Senior Applied Scientist (Applied Scientist until 11/2025)}{\textsc{Amazon AGI}}{Melbourne, Australia}{}{
+I work on web search, information retrieval and retrieval-augmented generation (RAG), and have contributed to most components of the search stack:
+\begin{itemize}
+  \item \textbf{Crawling:} web-graph signals for crawler prioritization.
+  \item \textbf{Content selection:} choosing which pages enter the search index under a size budget, using engagement, quality and language coverage.
+  \item \textbf{Document quality and authority:} domain- and page-level quality and authority signals.
+  \item \textbf{Retrieval and pre-ranking:} first-stage retrieval (L0) and pre-ranking (L1) components.
+  \item \textbf{Ranking:} neural document rankers and rerankers that select context for RAG.
+  \item \textbf{Evaluation and A/B testing:} offline evaluation with LLM judges, benchmarks, and A/B tests of search changes.
+\end{itemize}
+}
+\cventry{01/2020--11/2022}{Lecturer (Assistant Professor)}{\textsc{University of Queensland}}{Brisbane, Australia}{}{
+\begin{itemize}\raggedright
+  \item \textbf{Teaching:} coordinated Database Principles (INFS7901, 2020--2021) and Introduction to Data Science (DATA7001, 2021--2022), and taught Business Analytics Foundations (BSAN7205) and Foundations of Data Science (DATA2001).
+  \item \textbf{Supervision:} PhD, master's and bachelor's students working on NLP, social media and health.
+  \item \textbf{Research:} NLP for health, multilingual NLP and fairness, including WikiUMLS and \mbox{IndoLEM}/\mbox{IndoBERT} (COLING 2020) and fairness-aware class-imbalanced learning (EMNLP 2021).
+\end{itemize}
+}
 \cventry{12/2018--12/2019}{Associate Lecturer/Research Fellow in ARC Training Centre for Medical Technologies}{\textsc{Melbourne University}}{Melbourne, Australia}{}{
 	I hold a joint position as both an associate lecturer with lecturing and subject coordination responsibilities, and also a research fellow in ARC Training Centre in Cognitive Computing for Medical Technologies, where I'll be working on NLP for medical decision making. The research is a collaboration with researchers at The University of Melbourne (Tim Baldwin and Karin Verspoor) and IBM Research Australia.
 }
 \cventry{04/2018--03/2019}{Research Fellow in NLP}{\textsc{Melbourne University}}{Melbourne, Australia}{}{
   I've joined the NLP group at the University of Melbourne, working on NLP for low-resource languages as part of the Ariel project supervised by Trevor Cohn. I finalised my work in transfer learning for low-resource languages as a long paper in ACL 2019.
 }
-\cventry{2016--2017}{Internship (4months)}{\textsc{Telstra TELCO}}{Melbourne, Australia}{}{
+\cventry{2016--2017}{Internship (4 months)}{\textsc{Telstra TELCO}}{Melbourne, Australia}{}{
 I worked on customer intent prediction in interactive voice response (IVR) systems based on 
 historical events (website visits, previous calls). My work involved working with technologies like GreenPlum and Theano to create learning models that can predict the intent of a customer 
 (e.g. talking about billing, a problem with their Smart TV service or a failing modem) 
@@ -161,15 +102,12 @@ resulting customer satisfaction and cost reduction.
 The CTO of the company mentioned the results of my work in a general meeting and supported the investment of the company in the same line of work to improve customer experience.
 }
 
-
-%------------------------------------------------
-
-\cventry{2013--2014}{Researcher}{\textsc{Linneaus University}}{Stockholm, Sweden}{}{
+\cventry{2013--2014}{Researcher}{\textsc{Linnaeus University}}{Stockholm, Sweden}{}{
 I worked on Information Retrieval, 
 vector space models, feature extraction and classification/clustering of Stance/Sentiment in real time big data streams.
 }
 
-\cventry{2011--2013}{Java Developer}{\textsc{MITRC}}{Tehran, Iran}{}{
+\cventry{2011--2013}{Java Developer}{\textsc{Telecomfeed Iranian}}{Tehran, Iran}{}{
 I was responsible for a team of 4 developers working on the crawler component of a large scale web search engine. 
 I could improve the crawler's performance from just 1 million fetched URLs to 1 billion at the end. 
 The crawler had about 2 billion URLs where 1 billion ones were fetched and updated regularly. 
@@ -183,50 +121,32 @@ MSSQL. Cisco Switching Administrator (50+ access switches and 4 distribution swi
 (Active Directory, High Availability, Centralised Management), ERP Administrator (Supply Chain, Salary, HR), Microsoft SQL Server Administrator and Developer.
 I learned to work with technology under heavy pressure where a medium sized company (2k+ users) relies on your design and administration 24/7.
 }
-%------------------------------------------------
-
 
 %----------------------------------------------------------------------------------------
-%	AWARDS SECTION
+%	PUBLICATIONS
 %----------------------------------------------------------------------------------------
 
-
+\section{Publications}
+\cvitem{}{Please see my Google Scholar at\newline \href{https://scholar.google.com.au/citations?user=WhPw2I0AAAAJ&hl=en}{\nolinkurl{scholar.google.com.au/citations?user=WhPw2I0AAAAJ}}}
 
 %----------------------------------------------------------------------------------------
-%	COMPUTER SKILLS SECTION
+%	ACADEMIC ACTIVITIES
+%----------------------------------------------------------------------------------------
+
+\section{Academic Activities}
+\cvlistitem{Reviewed for ACL, EMNLP and EACL in the last few years.}
+\cvlistitem{Co-chair of ALTA2021 and W-NUT workshop in the last few years.}
+\cvlistitem{Computational Social Science Area Chair for ACL, 2020.}
+\cvlistitem{Coordinator for Introduction to Data Science, and Database Principles courses, 2020, 2021 and 2022, UQ.}
+\cvlistitem{Supervised about ten bachelor and master thesis and three PhD students, UQ.}
+
+%----------------------------------------------------------------------------------------
+%	TECHNICAL SKILLS
 %----------------------------------------------------------------------------------------
 
 \section{Technical skills}
-
-\cvitem{NLP}{Expertise in Core NLP tasks}
-\cvitem{Machine Learning}{Expertise in Deep Learning frameworks, and their
-application to text, image, and graph data.}
-\cvitem{Collaboration}{Git, JIRA, GreenHopper}
+\cvitem{NLP}{Hands-on experience in NLP (e.g. LLM, Pytorch)}
 \cvitem{Big Data}{Experienced in Hadoop MapReduce, NoSQL and Hive}
-\cvitem{Database}{SQL, GreenPlum, HBase, Lucene}
-\cvitem{Network}{Experienced in Cisco Switching Network Design and Maintenance}
-\cvitem{Programming}{Experienced in Python and Java}
-
-
-%----------------------------------------------------------------------------------------
-%	LANGUAGES SECTION
-%----------------------------------------------------------------------------------------
-
-
-
-\section{Honours and Awards}
-\cvitem{2020} {Awarded QUEX grant to support one PhD student in Social Computing.}
-\cvitem{2017}   {My paper on geolocation was selected to be presented in the outstanding session in ACL 2017.}
-\cvitem{2015}   {Awarded Melbourne University's Travel Scholarship to attend NAACL 2015 conference.}
-\cvitem{2015}   {Awarded Google's Travel Scholarship to attend ACL 2015 conference.}
-\cvitem{2014}   {Awarded Australia's government scholarship (IPRS) for PhD studies in The University of Melbourne.}
-\cvitem{2013}   {Graduated as the top student of the M.Sc. program in Computational Linguistics from Sharif U. of Tech.}
-\cvitem{2002}   {Ranked 241st among more than 500k high school students in national entrance exam for universities in Iran.}
-
-
-
-
-%----------------------------------------------------------------------------------------
-
+\cvitem{Programming}{Experienced in Python, Java, SQL, and Dev. tools}
 
 \end{document}
